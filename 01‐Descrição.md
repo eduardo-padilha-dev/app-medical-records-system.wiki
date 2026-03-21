@@ -8,14 +8,14 @@ Este tema é relevante pois a digitalização de prontuários ainda é um desafi
  
 O **Medical Records System** oferece um conjunto de funcionalidades distribuídas entre três perfis de usuário, cada um com responsabilidades bem definidas:
  
-### 🔑 Administrador
+### Administrador
 O administrador possui acesso total ao sistema e é responsável pela gestão dos usuários. Ele pode:
  
 - Cadastrar e gerenciar médicos e secretárias;
 - Acessar todas as funcionalidades do sistema;
 - Monitorar o uso geral da plataforma.
  
-### 🗂️ Secretaria
+### Secretaria
 A secretária é responsável pela operação administrativa da clínica. Ela pode:
  
 - Cadastrar e editar pacientes;
@@ -24,7 +24,7 @@ A secretária é responsável pela operação administrativa da clínica. Ela po
 - Realizar upload de documentos e exames dos pacientes;
 - **Não possui acesso** ao conteúdo dos prontuários médicos após o upload.
  
-### 👨‍⚕️ Médico
+### Médico
 O médico é responsável pelo acompanhamento clínico dos pacientes. Ele pode:
  
 - Visualizar apenas os pacientes vinculados às suas consultas;
