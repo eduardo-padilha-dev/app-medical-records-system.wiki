@@ -6,4 +6,4 @@
 
 ## Saiba mais
 
-1. [[Descrição]()]
+1. [[Descrição](./../wiki/1-Descrição)]
