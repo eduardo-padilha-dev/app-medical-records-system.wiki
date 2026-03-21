@@ -6,4 +6,4 @@
 
 ## Saiba mais
 
-1. [[Descrição](https://claude.ai/wiki/1.-Descri%C3%A7%C3%A3o)](../../wiki/1.-Descrição)
+1. [[Descrição]()]
