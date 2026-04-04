@@ -6,7 +6,7 @@
 
 ## Saiba mais
 
-01- [Descrição](./../wiki/01‐--Descrição)
+01- [Descrição](./../wiki/01-‐-Descrição)
 02- [Diagramas de Atividades](./../wiki/02-‐-Diagramas-de-Atividades)
 
 [Mantenedores](./../wiki/Mantenedores)
