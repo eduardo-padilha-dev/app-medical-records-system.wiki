@@ -7,7 +7,7 @@ link do video
 
 ## Diagrama do Atendimento médico
 
-<img width="4364" height="2521" alt="Diagrama  drawio" src="https://github.com/user-attachments/assets/f3eb2cb5-e481-4712-8f57-1c99739a8743" />
+<img alt="Diagrama  drawio" src="https://github.com/user-attachments/assets/f3eb2cb5-e481-4712-8f57-1c99739a8743" />
 
 
 ## Diagrama do Anexo de exames no Sistema
