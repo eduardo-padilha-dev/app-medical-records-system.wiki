@@ -2,7 +2,7 @@
 link do video
 
 ## Diagrama do fluxo geral
-<img width="2401" height="831" alt="Diagrama Atividade 2 drawio" src="https://github.com/user-attachments/assets/29dc862c-e764-46bf-aa22-9373d848143c" />
+<img alt="Diagrama Atividade 2 drawio" src="https://github.com/user-attachments/assets/29dc862c-e764-46bf-aa22-9373d848143c" />
 
 
 ## Diagrama do Atendimento médico
