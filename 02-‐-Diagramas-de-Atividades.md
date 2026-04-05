@@ -10,4 +10,4 @@ link do video
 
 
 ## Diagrama do Anexo de exames no Sistema
-<img width="600" height="400" alt="Diagrama Atividade 2 drawio (1)" src="https://github.com/user-attachments/assets/2b15226d-8b2c-468a-bbbd-e47759dd25d0" />
+<img width="2401" height="831" alt="Diagrama Atividade 2 drawio (1)" src="https://github.com/user-attachments/assets/2b15226d-8b2c-468a-bbbd-e47759dd25d0" />
