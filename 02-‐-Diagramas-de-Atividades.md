@@ -1,5 +1,5 @@
 ## Video
-link do video
+[link do video](https://www.youtube.com/watch?v=cDDD1ius7dI)
 ## Diagrama do fluxo geral
 <img alt="Diagrama Atividade 2 drawio" src="https://github.com/user-attachments/assets/29dc862c-e764-46bf-aa22-9373d848143c" />
 
