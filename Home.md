@@ -10,7 +10,7 @@
 
 02 - [Diagramas de Atividades](./../wiki/02-‐-Diagramas-de-Atividades)
 
-03 - [Modelo do Banco de Dados](./../wiki/03---Modelo-do-Banco-de-Dados)
+03 - [Modelo do Banco de Dados](./../wiki/03-‐-Modelo-do-Banco-de-Dados)
 
 [Mantenedores](./../wiki/Mantenedores)
 
