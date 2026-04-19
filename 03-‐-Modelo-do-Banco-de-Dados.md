@@ -9,4 +9,4 @@ O modelo de banco de dados foi projetado para suportar as funcionalidades essenc
 ---
 
 ## Modelo
-<img width="2080" height="884" alt="banco-de-dados" src="https://res.cloudinary.com/dtwdhlfh7/image/upload/v1776638601/banco-de-dados_w3ymjt.png" />
+<img alt="banco-de-dados" src="https://res.cloudinary.com/dtwdhlfh7/image/upload/v1776638601/banco-de-dados_w3ymjt.png" />
