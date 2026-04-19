@@ -1,5 +1,5 @@
 ## Video
-[link do video](inserir-link-do-video)
+Sera apresentado em sala de aula 
 
 ---
 
@@ -9,4 +9,4 @@ O modelo de banco de dados foi projetado para suportar as funcionalidades essenc
 ---
 
 ## Modelo
-<img alt="Modelo de Entidade Relacionamento" src="inserir-link-imagem" />
+<img width="2080" height="884" alt="banco-de-dados" src="https://github.com/user-attachments/assets/9286e537-8611-414d-9192-ade2b4775451" />
