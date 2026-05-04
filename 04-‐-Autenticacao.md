@@ -1,7 +1,5 @@
 # Autenticação
 
----
-
 ## Video
 Sera apresentado em sala de aula 
 
