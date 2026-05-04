@@ -12,5 +12,7 @@
 
 03 - [Modelo do Banco de Dados](./../wiki/03-‐-Modelo-do-Banco-de-Dados)
 
+04 - [Autenticação](./../wiki/04-‐-Autenticacao)
+
 [Mantenedores](./../wiki/Mantenedores)
 
