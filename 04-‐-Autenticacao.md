@@ -85,6 +85,8 @@ A entrega possui testes automatizados cobrindo os principais cenários:
 
 [PR FIX epic/autenticacao](https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/15) - 06/05/2026
 
+[PR REFACTOR epic/autenticacao](https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/17) - 13/05/2026
+
 ## Dados dos usuários
 
 Para os dados de usuários foi criado um populate. Neste populate são criados quatro usuários:
