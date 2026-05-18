@@ -22,7 +22,7 @@ Foram criados/entregues:
 A aplicação passou a expor páginas e ações específicas para o gerenciamento de prontuários, acessíveis conforme o perfil:
 
 - Médico: criar, listar, visualizar, editar e excluir prontuários dos seus pacientes.
-- Paciente: visualizar seus próprios prontuários (leitura somente).
+- Secretaria: criar, listar, visualizar, editar agendamentos.
 
 Cada perfil é redirecionado para a sua área após a autenticação quando aplicável.
 
@@ -36,18 +36,12 @@ A entrega inclui feedback visual para os principais fluxos:
 - Prontuário removido com sucesso.
 - Redirecionamento ao tentar acessar áreas restritas sem autorização.
 
-### Autenticação do usuário (login)
-
-O login é realizado por e-mail e senha. Ao autenticar, o sistema identifica o perfil (médico ou paciente) e apresenta as opções correspondentes.
-
 ### Áreas restritas da aplicação
 
 As seguintes rotas/areas foram protegidas por autenticação e por perfil:
 
-- `/doctor/medical_records` (ações de médico)
-- `/patient/medical_records` (visualização do paciente)
-
-Além disso, a tela de login redireciona automaticamente usuários já autenticados para sua home correta.
+- `/medical_records`
+- `/appointments`
 
 ### Testes das funcionalidades implementadas
 
