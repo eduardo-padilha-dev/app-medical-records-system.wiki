@@ -1,107 +1,79 @@
-# Autenticação
+# Autenticação e CRUD de Prontuários
 
 ## Video
-Sera apresentado em sala de aula
+
 
 ## Informações da entrega
 
 ### Sobre
 
-Entrega responsável por implementar autenticação e autorização por perfil na aplicação Medical Records System.
+Entrega responsável por implementar o CRUD de prontuários (medical records) no sistema Medical Records System.
 
-Foram criados:
+Foram criados/entregues:
 
-- Página de login.
-- Redirecionamento pós-login por perfil do usuário.
-- Páginas específicas para cada tipo de usuário.
-- Áreas restritas com middlewares de acesso.
-- Mensagens de feedback para login, acesso e logout.
-- Cobertura de testes para os fluxos implementados.
+- Interfaces para criação, edição, visualização e listagem de prontuários.
+- Ações para exclusão de prontuários com confirmação do usuário.
+- Proteção de rotas e restrição de acesso por perfil (médico/paciente).
+- Mensagens de feedback para operações (criação, atualização, exclusão, acesso negado).
+- Cobertura de testes para os fluxos principais.
 
-### Criação da página de login e páginas específicas por usuário
+### Criação das páginas e áreas por perfil
 
-A aplicação passou a ter uma página de login própria e páginas separadas para cada perfil autenticado:
+A aplicação passou a expor páginas e ações específicas para o gerenciamento de prontuários, acessíveis conforme o perfil:
 
-- Administrador.
-- Médico.
-- Secretária.
-- Paciente.
+- Médico: criar, listar, visualizar, editar e excluir prontuários dos seus pacientes.
+- Paciente: visualizar seus próprios prontuários (leitura somente).
 
-Cada perfil acessa a sua respectiva home após a autenticação.
+Cada perfil é redirecionado para a sua área após a autenticação quando aplicável.
 
 ### Mensagens de feedback ao usuário
 
-A entrega inclui feedback visual para os principais fluxos de autenticação:
+A entrega inclui feedback visual para os principais fluxos:
 
-- Login com dados válidos.
-- Login com dados inválidos.
-- Logout realizado com sucesso.
-- Redirecionamento automático ao tentar acessar áreas restritas sem autenticação.
+- Prontuário criado com sucesso.
+- Erros de validação no formulário de criação/edição.
+- Prontuário atualizado com sucesso.
+- Prontuário removido com sucesso.
+- Redirecionamento ao tentar acessar áreas restritas sem autorização.
 
 ### Autenticação do usuário (login)
 
-O login é feito com:
-
-- E-mail
-- Senha
-
-Ao autenticar, o sistema identifica o perfil do usuário e o redireciona para a área correta.
+O login é realizado por e-mail e senha. Ao autenticar, o sistema identifica o perfil (médico ou paciente) e apresenta as opções correspondentes.
 
 ### Áreas restritas da aplicação
 
-As seguintes rotas foram protegidas por autenticação e por perfil:
+As seguintes rotas/areas foram protegidas por autenticação e por perfil:
 
-- `/admin`
-- `/doctor`
-- `/secretary`
-- `/patient`
+- `/doctor/medical_records` (ações de médico)
+- `/patient/medical_records` (visualização do paciente)
 
-Além disso, a tela de login não deve permanecer aberta para um usuário já autenticado, sendo redirecionada para a home correta.
+Além disso, a tela de login redireciona automaticamente usuários já autenticados para sua home correta.
 
 ### Testes das funcionalidades implementadas
 
 A entrega possui testes automatizados cobrindo os principais cenários:
 
-1. Testes de aceitação
-   - Acesso à tela de login.
-   - Login com dados incorretos.
-   - Login com sucesso.
-   - Logout.
-2. Testes de acesso
+1. Testes de acesso
    - Rotas protegidas sem autenticação.
-   - Rotas de perfil autenticado.
-   - Redirecionamento de usuário autenticado ao acessar o login.
-3. Testes unitários
-   - Model `User`.
-   - Autenticação e sessão.
-   - Router, Route e Request.
-   - Validações.
+   - Acesso restrito por perfil (médico vs paciente).
+   - Redirecionamento de usuário autenticado ao tentar acessar o login.
 
 ## PRs da Entrega
 
-### Autenticação e área restrita
-
-[PR epic/autenticao](https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/13) - 03/05/2026
-
-[PR FIX epic/autenticacao](https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/15) - 06/05/2026
-
-[PR REFACTOR epic/autenticacao](https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/17) - 13/05/2026
+- CRUD Prontuários (https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/23)
 
 ## Dados dos usuários
 
-Para os dados de usuários foi criado um populate. Neste populate são criados quatro usuários:
+O projeto inclui um script de populate que cria usuários de exemplo (administrador, secretária, médico e paciente). O populate atual insere apenas usuários e perfis — não há inserção automática de prontuários no populate padrão.
 
-- Um administrador.
-- Uma secretária.
-- Um médico.
-- Um paciente.
-
-Para popular o banco de dados execute os seguintes comandos:
+Para popular o banco de dados execute:
 
 ```bash
 ./run db:reset
 ./run db:populate
 ```
+
+Os usuários criados pelo populate têm as seguintes credenciais de exemplo:
 
 ### Dados de Login Administrador
 
