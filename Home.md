@@ -14,5 +14,7 @@
 
 04 - [Autenticação](./../wiki/04-‐-Autenticacao)
 
+05 - [CRUD](./../wiki/05---CRUD)
+
 [Mantenedores](./../wiki/Mantenedores)
 
