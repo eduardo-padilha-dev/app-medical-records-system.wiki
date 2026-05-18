@@ -1,7 +1,7 @@
 # Entrega: CRUD de Prontuários
 
 **Vídeo**
-- **Explicativo:** https://youtu.be/Bfj0dzQsN8s
+- **Explicativo:**
 
 **Informações da Entrega**
 - **Sobre:** Entrega do CRUD de Prontuários (Medical Records) no sistema.
