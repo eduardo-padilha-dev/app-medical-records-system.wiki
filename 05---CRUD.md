@@ -58,6 +58,8 @@ A entrega possui testes automatizados cobrindo os principais cenários:
 - CRUD Prontuários (PRs relacionados a esta entrega)
 https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/23
 
+https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/25
+
 ## Dados dos usuários
 
 O projeto inclui um script de populate que cria usuários de exemplo (administrador, secretária, médico e paciente). O populate atual insere apenas usuários e perfis — não há inserção automática de prontuários no populate padrão.
