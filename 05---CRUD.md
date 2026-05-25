@@ -56,6 +56,7 @@ A entrega possui testes automatizados cobrindo os principais cenários:
 ## PRs da Entrega
 
 - CRUD Prontuários (PRs relacionados a esta entrega)
+
 https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/23
 
 https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/25
