@@ -2,6 +2,8 @@
 
 ## Vídeo Explicativo
 
+https://youtu.be/STM0Z_gl734
+
 ---
 
 ## Informações da entrega
