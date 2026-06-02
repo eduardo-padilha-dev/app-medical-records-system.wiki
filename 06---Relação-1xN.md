@@ -27,15 +27,83 @@ Foram criados/entregues:
 ### PRs da Entrega
 
 Upload de Exames (PRs relacionados a esta entrega)
-
+https://github.com/eduardo-padilha-dev/app-medical-records-system/pull/32
 
 ---
 
 ## Dados dos usuários
 
-O projeto inclui um script de populate que cria usuários de exemplo (administrador, secretária, médico e paciente). Para testar a funcionalidade de exames, recomenda-se acessar com o perfil de Médico (para anexar) ou Paciente (para visualizar os próprios exames).
+O projeto inclui um script de populate que cria usuários de exemplo (administrador, secretária, médico e paciente). O populate atual insere apenas usuários e perfis — não há inserção automática de prontuários no populate padrão.
 
-Para popular o banco de dados execute os seguintes comandos:
+Para popular o banco de dados execute:
+
 ```bash
-./run db:reset  
+./run db:reset
 ./run db:populate
+```
+
+Os usuários criados pelo populate têm as seguintes credenciais de exemplo:
+
+### Dados de Login Administrador
+
+E-mail:
+
+admin@clin.com
+
+Senha:
+
+password
+
+### Dados de Login Secretária
+
+E-mail:
+
+secretary@clin.com
+
+Senha:
+
+password
+
+### Dados de Login Médico
+
+E-mail:
+
+doctor@clin.com
+
+Senha:
+
+password
+
+### Dados de Login Paciente
+
+E-mail:
+
+patient@patient.com
+
+Senha:
+
+password
+
+## Testes
+
+### PHPUnit
+
+```bash
+./run test
+```
+
+### PHPCS
+
+```bash
+./run phpcs
+```
+
+### PHPStan
+
+```bash
+./run phpstan
+```
+
+## Mais informações
+
+Para mais informações consulte o arquivo `run` do repositório, nele constam todos os comandos simplificados do projeto.
