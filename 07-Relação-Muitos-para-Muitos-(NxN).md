@@ -16,7 +16,6 @@ Esta entrega tem como objetivo implementar a funcionalidade de relacionamento **
 
 O relacionamento NxN permite que uma entidade esteja associada a diversas ocorrências de outra entidade e, ao mesmo tempo, que essa segunda entidade também possa estar relacionada a diversas ocorrências da primeira. Para representar esse tipo de relacionamento foi utilizada uma **tabela intermediária (Pivot Table)**, responsável por armazenar as associações entre as entidades.
 
-A implementação foi realizada utilizando o relacionamento **BelongsToMany**, fornecido pelo ActiveRecord do framework, permitindo manipular as relações de forma simples e organizada.
 
 ---
 
