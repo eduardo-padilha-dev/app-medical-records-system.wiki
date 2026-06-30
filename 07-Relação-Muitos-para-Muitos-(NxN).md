@@ -4,8 +4,7 @@
 
 ## Vídeo Explicativo
 
-> Adicionar o link do vídeo após a gravação.
-
+> https://youtu.be/swltjrGJBY4
 ---
 
 # Informações da entrega
