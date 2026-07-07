@@ -4,7 +4,7 @@
 
 ## Vídeo Explicativo
 
-> Inserir aqui o link do vídeo da apresentação.
+> [Inserir aqui o link do vídeo da apresentação.](https://youtu.be/cGQO3rkkuag)
 
 ---
 
