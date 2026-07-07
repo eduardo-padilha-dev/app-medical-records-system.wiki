@@ -5,6 +5,7 @@
 ## Vídeo Explicativo
 
 > [vídeo da apresentação.](https://youtu.be/cGQO3rkkuag)
+(https://youtu.be/cGQO3rkkuag)
 
 ---
 
